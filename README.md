@@ -25,11 +25,10 @@
 <!-- ===================== HEADER BANNER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Anurag%20Gautam&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Always%20Learning&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Anurag%20Gautam&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%7C%20GenAI%20%7C%20RAG%20Systems&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Header banner" />
 
-<!-- Typing animation -->
 <a href="https://github.com/aaric12">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Hi+there!+%F0%9F%91%8B+I'm+Anurag;Full-Stack+%26+AI%2FML+Enthusiast;Python+%7C+TypeScript+%7C+C%2B%2B;Turning+ideas+into+working+products+%F0%9F%9A%80" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+there!+%F0%9F%91%8B+I'm+Anurag;B.Tech+%E2%80%A2+AI+%26+ML+%E2%80%A2+Bennett+University;Building+RAG+%26+LLM+applications+with+Python+%2B+FastAPI;1st+Place+%E2%80%A2+Smart+India+Hackathon+2025+%F0%9F%8F%86" alt="Typing animation" />
 </a>
 
 <br/>
@@ -41,6 +40,16 @@
 </div>
 
 <br/>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech in Computer Science (AI & ML) at **Bennett University**
+- 🤖 I build **RAG and LLM-based applications** with Python and FastAPI
+- 🏆 **1st Place**, Smart India Hackathon 2025 (problem statement winner)
+- 📄 Co-authored research on AI-based fintech fraud detection, published by **Springer Nature**
+- 🔎 Looking for **GenAI / AI Engineering internship** roles
 
 ---
 
@@ -62,42 +71,100 @@
 <div align="center">
 
 ### 🧠 Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/C/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 🖥️ Backend & Frameworks
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB)
+### ✨ Generative AI
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge)
+![RAGAS](https://img.shields.io/badge/RAGAS-0F766E?style=for-the-badge)
 
-### 🗄️ Databases & ORM
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
-
-### ☁️ Cloud & Deployment
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-### 🤖 AI / ML & Data Science
+### 🤖 AI / ML
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![SVM](https://img.shields.io/badge/SVM-302B63?style=for-the-badge)
+
+### ⚙️ Backend & Data
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=Matplotlib&logoColor=black)
 
-### 🎨 Design
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white)
+### 🖥️ Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 🛠️ Tools
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌊 Neersence</h3>
+      <b>AI-Powered Ocean Data Explorer</b><br/><br/>
+      RAG pipeline over Argo float data with semantic search, Gemini-powered natural-language queries with multi-turn memory, and a Next.js dashboard with Leaflet maps.<br/><br/>
+      <sub><code>Python</code> <code>FastAPI</code> <code>ChromaDB</code> <code>Sentence Transformers</code> <code>Gemini</code> <code>PostgreSQL</code> <code>Next.js</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔐 QKD Learning Platform</h3>
+      <b>Quantum Key Distribution, simulated live</b><br/><br/>
+      Full-stack platform simulating BB84 and B92 with real-time WebSocket updates. An attack-detection classifier reaches 87.5% accuracy and 0.969 AUC.<br/><br/>
+      <sub><code>Python</code> <code>FastAPI</code> <code>Qiskit</code> <code>React</code> <code>Vite</code> <code>scikit-learn</code> <code>PostgreSQL</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧳 AI Travel Planner</h3>
+      <b>Personalized itinerary generator</b><br/><br/>
+      Ranks destinations with TF-IDF and cosine similarity, then generates day-wise itineraries with budget breakdowns using the Gemini API.<br/><br/>
+      <sub><code>Python</code> <code>Streamlit</code> <code>scikit-learn</code> <code>TF-IDF</code> <code>Gemini</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Fraud Detection Research</h3>
+      <b>Legendre-kernel SVM, Springer LNNS (ICCCN 2024)</b><br/><br/>
+      Vehicle-insurance fraud detection with Boruta feature selection (33 to 9 variables). F1 improved from 0.014 to 0.461 on a highly imbalanced dataset.<br/><br/>
+      <sub><code>Python</code> <code>SVM</code> <code>Boruta</code> <code>scikit-learn</code></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+| 🏅 | Achievement |
+|:---:|:---|
+| 🥇 | **1st Place**, Smart India Hackathon 2025 (problem statement winner) |
+| 📄 | Co-authored **"AI Driven Fraud-Detection in Fintech"**, Springer LNNS vol. 1293, ICCCN 2024 (2025) |
+| 🎓 | DeepLearning.AI: **Neural Networks and Deep Learning** |
+| 🎓 | DeepLearning.AI: **Build Basic Generative Adversarial Networks (GANs)** |
+
+</div>
+
+<div align="center">
+
+<!-- GitHub trophies (compact, one row) -->
+[![trophy](https://github-profile-trophy.vercel.app/?username=aaric12&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -122,21 +189,17 @@
 
 ---
 
-## 🏆 GitHub Trophies
+## 📈 Activity
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=aaric12&theme=radical&no-frame=false&no-bg=true&margin-w=4&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+<!-- Contribution calendar (very reliable) -->
+<img src="https://ghchart.rshah.org/7c3aed/aaric12" alt="Contribution calendar" width="95%" />
 
-</div>
+<br/><br/>
 
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aaric12&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+<!-- Activity graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aaric12&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true&radius=10&custom_title=Contribution%20Activity" alt="Activity graph" width="95%" />
 
 </div>
 
