@@ -49,8 +49,6 @@
 - 🤖 I build **RAG and LLM-based applications** with Python and FastAPI
 - 🏆 **1st Place**, Smart India Hackathon 2025 (problem statement winner)
 - 📄 Co-authored research on AI-based fintech fraud detection, published by **Springer Nature**
-- 🔎 Looking for **GenAI / AI Engineering internship** roles
-
 ---
 
 ## 🌐 Connect With Me
@@ -113,41 +111,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌊 Neersence</h3>
-      <b>AI-Powered Ocean Data Explorer</b><br/><br/>
-      RAG pipeline over Argo float data with semantic search, Gemini-powered natural-language queries with multi-turn memory, and a Next.js dashboard with Leaflet maps.<br/><br/>
-      <sub><code>Python</code> <code>FastAPI</code> <code>ChromaDB</code> <code>Sentence Transformers</code> <code>Gemini</code> <code>PostgreSQL</code> <code>Next.js</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 QKD Learning Platform</h3>
-      <b>Quantum Key Distribution, simulated live</b><br/><br/>
-      Full-stack platform simulating BB84 and B92 with real-time WebSocket updates. An attack-detection classifier reaches 87.5% accuracy and 0.969 AUC.<br/><br/>
-      <sub><code>Python</code> <code>FastAPI</code> <code>Qiskit</code> <code>React</code> <code>Vite</code> <code>scikit-learn</code> <code>PostgreSQL</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧳 AI Travel Planner</h3>
-      <b>Personalized itinerary generator</b><br/><br/>
-      Ranks destinations with TF-IDF and cosine similarity, then generates day-wise itineraries with budget breakdowns using the Gemini API.<br/><br/>
-      <sub><code>Python</code> <code>Streamlit</code> <code>scikit-learn</code> <code>TF-IDF</code> <code>Gemini</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ Fraud Detection Research</h3>
-      <b>Legendre-kernel SVM, Springer LNNS (ICCCN 2024)</b><br/><br/>
-      Vehicle-insurance fraud detection with Boruta feature selection (33 to 9 variables). F1 improved from 0.014 to 0.461 on a highly imbalanced dataset.<br/><br/>
-      <sub><code>Python</code> <code>SVM</code> <code>Boruta</code> <code>scikit-learn</code></sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🏆 Achievements
 
 <div align="center">
@@ -163,47 +126,7 @@
 
 <div align="center">
 
-<!-- GitHub trophies (compact, one row) -->
-[![trophy](https://github-profile-trophy.vercel.app/?username=aaric12&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<a href="https://github.com/aaric12">
-  <img height="180" src="https://github-readme-stats.shion.dev/api?username=aaric12&theme=radical&hide_border=true&include_all_commits=true&count_private=false&show_icons=true&bg_color=0f0c29,302b63,24243e&title_color=a78bfa&icon_color=a78bfa&text_color=e5e7eb" alt="GitHub stats" />
-</a>
-<a href="https://github.com/aaric12">
-  <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=aaric12&theme=radical&hide_border=true&include_all_commits=true&count_private=false&layout=compact&bg_color=0f0c29,302b63,24243e&title_color=a78bfa&text_color=e5e7eb" alt="Top languages" />
-</a>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=aaric12&theme=radical&hide_border=true&background=0f0c29&ring=a78bfa&fire=f97316&currStreakLabel=a78bfa" alt="GitHub streak" />
-
-</div>
-
----
-
-## 📈 Activity
-
-<div align="center">
-
-<!-- Contribution calendar (very reliable) -->
-<img src="https://ghchart.rshah.org/7c3aed/aaric12" alt="Contribution calendar" width="95%" />
-
-<br/><br/>
-
-<!-- Activity graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aaric12&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true&radius=10&custom_title=Contribution%20Activity" alt="Activity graph" width="95%" />
-
-</div>
-
----
 
 ## 🔝 Top Contributed Repos
 
